@@ -1,0 +1,5 @@
+bedrooms,bathrooms,area,parking,airconditioning,Predicted_Price,Category,stories,mainroad,guestroom,basement,hotwaterheating,furnishingstatus,Main_City_Distance,Nearby_Facilities,House_Face,Crime_Rate,Property_Type,prefarea
+129,10,12790,6,yes,5933510.6,Medium Budget,,,,,,,,,,,,
+10,7,12790,2,yes,5840369.32,Medium Budget,2.0,yes,yes,yes,yes,furnished,5.0,5.0,north,3.0,villa,
+129,10,12790,1,yes,6107832.88,Medium Budget,6.0,yes,yes,yes,yes,,,,,,,yes
+6,3,238,2,yes,3245214.2,Medium Budget,2,yes,yes,no,yes,furnished,25,5,south,0,villa,
